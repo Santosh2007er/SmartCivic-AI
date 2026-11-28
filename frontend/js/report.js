@@ -188,26 +188,22 @@ function selectSampleImage(type, btnElement) {
 
   const sampleMap = {
     pothole: {
-      url: '/uploads/samples/pothole1.jpg',
-      name: 'pothole_sample1.jpg',
-      title: 'Severe Pothole on Highway'
+        url: '/uploads/samples/pothole1.png',
+        name: 'pothole1.png'
     },
     garbage: {
-      url: '/uploads/samples/garbage1.jpg',
-      name: 'garbage_sample1.jpg',
-      title: 'Overflowing Municipal Garbage Dump'
+        url: '/uploads/samples/garbage1.png',
+        name: 'garbage1.png'
     },
     damaged_road: {
-      url: '/uploads/samples/damaged_road1.jpg',
-      name: 'damaged_road_sample1.jpg',
-      title: 'Eroded Asphalt & Broken Road Surface'
+        url: '/uploads/samples/damaged_road1.png',
+        name: 'damaged_road1.png'
     },
     streetlight: {
-      url: '/uploads/samples/streetlight1.jpg',
-      name: 'streetlight_sample1.jpg',
-      title: 'Defective Streetlight Pole'
+        url: '/uploads/samples/streetlight1.png',
+        name: 'streetlight1.png'
     }
-  };
+};
 
   const sample = sampleMap[type];
   if (!sample) return;
