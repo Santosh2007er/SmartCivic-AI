@@ -54,10 +54,10 @@ app.use((err, req, res, next) => {
 // Start Server
 app.listen(PORT, () => {
   console.log(`================================================================`);
-  console.log(`  AI-POWERED SMART CIVIC ISSUE DETECTION - PROTOTYPE SERVER    `);
+  /*console.log(`  AI-POWERED SMART CIVIC ISSUE DETECTION - PROTOTYPE SERVER    `);
   console.log(`  Designathon 2.0 2026 | Rajalakshmi Institute of Technology     `);
   console.log(`  Team: DYNAMIC TRIO (Nisanthan S, Santosh G, Sooriya Vigneshwaran R)`);
-  console.log(`  Supporting UN SDG 11: Sustainable Cities and Communities       `);
+  console.log(`  Supporting UN SDG 11: Sustainable Cities and Communities       `);*/
   console.log(`================================================================`);
   console.log(`  * Web Application:  http://localhost:${PORT}`);
   console.log(`  * API Base:         http://localhost:${PORT}/api`);
